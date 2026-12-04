@@ -1,0 +1,33 @@
+query,doc_id,boolean,jaccard,dice,tfidf_cosine
+machine learning,D1,MATCH,0.4,0.5714,0.4852
+machine learning,D2,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+machine learning,D3,MATCH,0.4,0.5714,0.4852
+machine learning,D4,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+machine learning,D5,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+machine learning,D6,MATCH,0.3333,0.5,0.3483
+machine learning,D7,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+machine learning,D8,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+information retrieval,D1,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+information retrieval,D2,MATCH,0.4,0.5714,0.6325
+information retrieval,D3,MATCH,0.4,0.5714,0.4852
+information retrieval,D4,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+information retrieval,D5,NOT_RETRIEVED,0.1667,0.2857,0.2042
+information retrieval,D6,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+information retrieval,D7,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+information retrieval,D8,NOT_RETRIEVED,0.1667,0.2857,0.2042
+search algorithms,D1,NOT_RETRIEVED,0.1667,0.2857,0.2426
+search algorithms,D2,NOT_RETRIEVED,0.1667,0.2857,0.3162
+search algorithms,D3,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+search algorithms,D4,MATCH,0.4,0.5714,0.4084
+search algorithms,D5,NOT_RETRIEVED,0.1667,0.2857,0.2042
+search algorithms,D6,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+search algorithms,D7,NOT_RETRIEVED,0.1667,0.2857,0.1797
+search algorithms,D8,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+data analysis,D1,NOT_RETRIEVED,0.1667,0.2857,0.1464
+data analysis,D2,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+data analysis,D3,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+data analysis,D4,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+data analysis,D5,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+data analysis,D6,MATCH,0.3333,0.5,0.5774
+data analysis,D7,NOT_RETRIEVED,ZERO (0.0000),ZERO (0.0000),ZERO (0.0000)
+data analysis,D8,NOT_RETRIEVED,0.1667,0.2857,0.1232
